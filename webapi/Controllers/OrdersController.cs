@@ -7,5 +7,9 @@ namespace webapi.Controllers
     [ApiController]
     public class OrdersController : ControllerBase
     {
+        public OrdersController()
+        {
+            
+        }
     }
 }
