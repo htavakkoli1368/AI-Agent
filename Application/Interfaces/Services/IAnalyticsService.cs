@@ -8,7 +8,6 @@ namespace Application.Interfaces.Services
 {
     public interface IAnalyticsService
     {
-        Task<IReadOnlyList<Dictionary<string, object?>>>
-        ExecuteReadOnlyQueryAsync(string sql,CancellationToken cancellationToken = default);
+        Task<IReadOnlyList<Dictionary<string, object?>>> ExecuteReadOnlyQueryAsync(string sql,CancellationToken cancellationToken = default);
     }
 }

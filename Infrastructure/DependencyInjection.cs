@@ -1,6 +1,8 @@
 ﻿using Application.Interfaces.Repositories;
+using Application.Interfaces.Services;
 using Infrastructure.Persistence;
 using Infrastructure.Repository;
+using Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -22,6 +24,7 @@ namespace Infrastructure
             services.AddScoped<IProductRepository, ProductRepository>();
             services.AddScoped<IInventoryRepository, InventoryRepository>();
             services.AddScoped<IOrderRepository, OrderRepository>();
+            services.AddScoped<IAnalyticsService, AnalyticsService>();
             return services;
         }
     }

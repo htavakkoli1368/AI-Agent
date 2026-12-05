@@ -1,6 +1,7 @@
 ﻿using Application.Interfaces.Services;
 using Infrastructure.Persistence;
 using Infrastructure.Security;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;

@@ -59,5 +59,18 @@ class CommerceApiClient:
             response.raise_for_status()
             return response.json()
 
+    async def execute_analytics_query(self, sql: str):
+        async with httpx.AsyncClient(
+            base_url=BASE_URL,
+            verify=VERIFY_SSL,
+            timeout=20.0
+        ) as client:
 
+            response = await client.post(
+                "/api/analytics/query",
+                json={"sql": sql}
+            )
+  
+            response.raise_for_status()
+            return response.json()
 commerce_api_client = CommerceApiClient()

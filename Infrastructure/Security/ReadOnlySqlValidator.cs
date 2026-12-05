@@ -69,16 +69,15 @@ namespace Infrastructure.Security
 
                 base.ExplicitVisit(node);
             }
-
-            public override void ExplicitVisit(
-                QuerySpecification node)
+            public override void ExplicitVisit(SelectStatement node)
             {
-                // SELECT INTO is not allowed.
-                if (node.Into is not null)
+                if (node.Into != null)
                     IsValid = false;
 
                 base.ExplicitVisit(node);
             }
+
+ 
         }
     }
 }
